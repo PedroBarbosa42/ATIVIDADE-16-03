@@ -1,33 +1,40 @@
 @url = http://localhost:3000/filmes
+
+### Listar todos os filmes
 GET {{url}}
 
-###
-GET {{url}}/2
+### Buscar filme por ID (exemplo ID 1)
+GET {{url}}/1
 
-###
+### Criar novo filme
 POST {{url}}
 Content-Type: application/json
 
 {
-    "titulo" : "Teste"
+  "titulo": "Filme1",
+  "diretor": "Pedro",
+  "ano": 1999,
+  "assistido": false
 }
 
-###
+### Atualizar filme (parcial) - ID 2
 PUT {{url}}/2
 Content-Type: application/json
 
 {
-    "titulo": "Registro alterado",
-    "concluida": true
+  "assistido": true
 }
 
-###
+### Atualizar filme (todos os campos) - ID 1
 PUT {{url}}/1
 Content-Type: application/json
 
 {
-    "concluida" : true
+  "titulo": "Filme2",
+  "diretor": "Felipe",
+  "ano": 1980,
+  "assistido": true
 }
 
-###
+### Deletar filme - ID 2
 DELETE {{url}}/2

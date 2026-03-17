@@ -5,9 +5,8 @@ const app = express();
 const PORT = 3000;
 
 app.use(express.json());
-
-app.use("/tarefas", filmesRoutes);
+app.use("/filmes", filmesRoutes);
 
 app.listen(PORT, () => {
-    console.log(`Servidor executando em localhost:${PORT}`);
+  console.log(`Servidor executando em http://localhost:${PORT}`);
 });

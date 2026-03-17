@@ -1,9 +1,9 @@
-GET http://localhost:3000/saudacao/Marco
+GET http://localhost:3000/saudacao/Pedro
 
 ###
 POST http://localhost:3000/saudacao
 Content-Type: application/json
 
 {
-    "nome": "Pedro"
+    "nome": "Pedro Barbosa"
 }
